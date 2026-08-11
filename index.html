@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>You're Not Generic. Your Marketing Is. Sales Page Preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg: #EDF2F7;
+  --text: #1A2438;
+  --text-muted: #4A5468;
+  --border: #D4DCE5;
+  --cta: #0F1F2E;
+  --cta-hover: #050D17;
+  --band-soft: #FFFFFF;
+  --band-dark: #0F1F2E;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+  font-size: 17px;
+  font-weight: 400;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+section { width: 100%; padding: 72px 24px; }
+.inner { max-width: 720px; margin: 0 auto; }
+.inner.wide { max-width: 1200px; }
+.band-soft { background: var(--band-soft); padding-top: 56px; padding-bottom: 56px; }
+.band-dark { background: var(--band-dark); color: white; }
+.band-dark .cta-sub { color: rgba(255, 255, 255, 0.6); }
+
+.banner {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-muted);
+  margin-bottom: 32px;
+}
+
+h1 {
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 76px;
+  font-weight: 900;
+  text-transform: uppercase;
+  letter-spacing: -0.02em;
+  line-height: 1;
+  margin-bottom: 32px;
+}
+
+h2 {
+  font-family: 'Inter', -apple-system, sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  line-height: 1.2;
+  margin-bottom: 36px;
+  text-align: center;
+}
+
+.tagline {
+  font-size: 30px;
+  line-height: 1.3;
+  color: var(--text);
+  margin: 0 auto 48px;
+  font-weight: 600;
+  max-width: 1060px;
+}
+
+.band-dark .tagline { color: white; }
+
+p { margin-bottom: 18px; color: inherit; }
+p:last-child { margin-bottom: 0; }
+
+ul { list-style: none; margin-bottom: 8px; }
+ul li { padding-left: 28px; position: relative; margin-bottom: 14px; line-height: 1.55; }
+ul li::before {
+  content: ""; position: absolute; left: 0; top: 11px;
+  width: 6px; height: 6px; background: currentColor; border-radius: 50%;
+}
+
+.problem-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; align-items: start; }
+.problem-card { text-align: center; font-size: 17px; font-weight: 400; line-height: 1.5; color: var(--text); }
+.problem-emoji { font-size: 44px; line-height: 1; margin-bottom: 24px; display: block; }
+
+.logistics-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 48px; align-items: start; text-align: center; }
+.logistics-item { text-align: center; }
+.logistics-emoji { font-size: 44px; line-height: 1; margin-bottom: 20px; display: block; }
+.logistics-value { font-size: 22px; font-weight: 400; line-height: 1.3; color: var(--text); }
+
+.cta-wrapper { text-align: center; margin: 40px 0 8px; }
+.cta {
+  display: inline-block; background: var(--cta); color: white;
+  font-family: inherit; font-size: 16px; font-weight: 700;
+  letter-spacing: 0.08em; text-transform: uppercase;
+  padding: 20px 40px; border-radius: 6px; text-decoration: none;
+  transition: background 0.15s ease; cursor: pointer; border: none;
+}
+.cta:hover { background: var(--cta-hover); }
+.band-dark .cta { background: white; color: var(--text); }
+.band-dark .cta:hover { background: #F5F5F0; }
+
+.cta-sub {
+  display: block; margin-top: 14px; font-size: 14px;
+  color: var(--text-muted); letter-spacing: 0.1em;
+  text-transform: uppercase; font-weight: 400;
+}
+
+.faq-item { background: white; border: 1px solid var(--border); border-radius: 8px; margin-bottom: 16px; overflow: hidden; }
+.faq-item:last-child { margin-bottom: 0; }
+.faq-item summary {
+  padding: 22px 24px; font-size: 17px; font-weight: 400;
+  cursor: pointer; list-style: none;
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 16px; line-height: 1.4;
+}
+.faq-item summary::-webkit-details-marker { display: none; }
+.faq-item summary::after {
+  content: "+"; font-family: 'Inter', sans-serif;
+  font-size: 24px; font-weight: 400; color: var(--text-muted);
+  flex-shrink: 0; transition: transform 0.2s ease;
+}
+.faq-item[open] summary::after { transform: rotate(45deg); }
+.faq-a { padding: 0 24px 24px; font-size: 17px; line-height: 1.6; color: var(--text-muted); font-weight: 400; }
+.faq-a p { margin-bottom: 12px; }
+.faq-a p:last-child { margin-bottom: 0; }
+
+.your-story p { margin-bottom: 22px; }
+
+.hero { padding-top: 48px; padding-bottom: 64px; text-align: center; }
+.hero .cta-wrapper { margin-top: 32px; }
+
+.title-block { text-align: center; }
+.title-block h1 { margin-bottom: 24px; }
+.title-block .tagline { text-align: center; }
+
+.preview-note {
+  text-align: center; padding: 32px 24px;
+  font-size: 14px; font-weight: 400; color: var(--text-muted);
+  background: var(--bg);
+}
+
+@media (max-width: 680px) {
+  h1 { font-size: 46px; }
+  h2 { font-size: 24px; }
+  .tagline { font-size: 22px; }
+  section { padding: 48px 24px; }
+  .hero { padding-top: 40px; padding-bottom: 48px; }
+  .cta { padding: 18px 32px; font-size: 15px; }
+  .problem-grid { grid-template-columns: 1fr; gap: 32px; }
+  .logistics-grid { grid-template-columns: 1fr; gap: 40px; }
+  .logistics-emoji { font-size: 36px; }
+  .logistics-value { font-size: 20px; }
+}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="inner wide">
+    <div class="banner">Free On-Demand Workshop · Instant Access</div>
+    <h1>You're Not Generic. Your Marketing Is.</h1>
+    <p class="tagline">Online, you sound like everyone else, and posting more hasn't changed it. What will is one sentence that makes you impossible to confuse with anyone else. Uncover yours in the next 20 minutes.</p>
+    <div class="cta-wrapper">
+      <a href="https://ellarubymarketing.com/not-generic" class="cta">Get Instant Access</a>
+      <span class="cta-sub">Free · Watch anytime · Template included</span>
+    </div>
+  </div>
+</section>
+
+<section class="band-soft">
+  <div class="inner wide">
+    <div class="problem-grid">
+      <div class="problem-card">
+        <span class="problem-emoji">🙋</span>
+        You've spent ten years or more mastering your craft, and online you still feel like the best-kept secret.
+      </div>
+      <div class="problem-card">
+        <span class="problem-emoji">🙋</span>
+        You've been told the fix is to post more. So you post more, and it hasn't moved the needle.
+      </div>
+      <div class="problem-card">
+        <span class="problem-emoji">🙋</span>
+        Every piece of marketing advice you're handed is generic, so your marketing keeps coming out generic.
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="inner">
+    <h2>Inside this free workshop we'll:</h2>
+    <ul>
+      <li>Name the one person your work is actually for, down to the moment they're stuck in</li>
+      <li>Turn a decade of expertise into the shift the right client actually wants</li>
+      <li>Write the one sentence that makes that person think "that's for me"</li>
+      <li>Do it with a fill-in-the-blank template, so you leave with it written, not just understood</li>
+    </ul>
+    <div class="cta-wrapper">
+      <a href="https://ellarubymarketing.com/not-generic" class="cta">Get Instant Access</a>
+      <span class="cta-sub">Free · Watch anytime</span>
+    </div>
+  </div>
+</section>
+
+<section class="band-dark">
+  <div class="inner wide title-block">
+    <h1>You're Not Generic. Your Marketing Is.</h1>
+    <p class="tagline">Give me twenty focused minutes and you'll walk out with the one sentence that sets you apart, without posting a single thing.</p>
+    <div class="cta-wrapper">
+      <a href="https://ellarubymarketing.com/not-generic" class="cta">Get Instant Access</a>
+      <span class="cta-sub">Free · Watch anytime</span>
+    </div>
+  </div>
+</section>
+
+<section class="band-soft">
+  <div class="inner wide">
+    <div class="logistics-grid">
+      <div class="logistics-item">
+        <span class="logistics-emoji">📅</span>
+        <div class="logistics-value">Instant access, watch anytime</div>
+      </div>
+      <div class="logistics-item">
+        <span class="logistics-emoji">⏰</span>
+        <div class="logistics-value">About 20 minutes</div>
+      </div>
+      <div class="logistics-item">
+        <span class="logistics-emoji">🔴</span>
+        <div class="logistics-value">Template included</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="your-story">
+  <div class="inner">
+    <h2>Why I made this</h2>
+    <p>I used to think my credentials would speak for themselves. Surely depth would win. Then I got online, watched the loudest voices sell out programs, and realized being excellent at your work and being visible for your work are two completely different skills.</p>
+    <p>So I stopped copying influencers and built structure instead. That focus is how I scaled my own marketing business past $10,000 a month in under a year. It's also what changed things for the people I work with: an estate attorney who refused to be the stuffy lawyer named what made her different and watched her inquiries climb 15x in three months. A psychologist aligned her site with what she actually believed and made $20,000 in a single launch, without changing how she practices.</p>
+    <p>That's what this workshop is. A 20-minute head start on the one thing that makes all of it easier: knowing exactly who you serve and saying it in a way they recognize.</p>
+    <p>I'm Alex. I help experts stop being the best-kept secret. This workshop is the fastest first step I can give you.</p>
+  </div>
+</section>
+
+<section class="band-soft">
+  <div class="inner">
+    <h2>Got a question?</h2>
+    <details class="faq-item">
+      <summary>Is it really free?</summary>
+      <div class="faq-a"><p>Yes, actually free. You give an email, you get instant access to the workshop and the template.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>How long is it?</summary>
+      <div class="faq-a"><p>About 20 minutes. It's built to be watched in one sitting, and you'll be writing along the whole time.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Do I need anything to get the most out of it?</summary>
+      <div class="faq-a"><p>Just the free fill-in-the-blank template, which comes with your access. Have it open while you watch and you'll leave with your sentence done.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>I'm not a tech or marketing person. Will I keep up?</summary>
+      <div class="faq-a"><p>Yes. This is one framework and one sentence, taught plainly. If you know your work, you have everything you need to write it.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>Will you pitch me something?</summary>
+      <div class="faq-a"><p>At the end I mention Proprietary by Design, my done-with-you program for experts who want their whole business to sound this distinct. It's there if you want it, and the workshop stands on its own either way.</p></div>
+    </details>
+    <details class="faq-item">
+      <summary>What if I think I already know my positioning?</summary>
+      <div class="faq-a"><p>Then this is a 20-minute gut check. Most experts who are sure of their positioning still can't say it in one sentence a stranger would recognize. If yours holds up, you'll leave more certain. If it wobbles, you'll leave with a better one.</p></div>
+    </details>
+  </div>
+</section>
+
+<section class="band-dark">
+  <div class="inner wide title-block">
+    <h1>You're Not Generic. Your Marketing Is.</h1>
+    <p class="tagline">Uncover the one sentence that makes you impossible to confuse with anyone else, in the next 20 minutes.</p>
+    <div class="cta-wrapper">
+      <a href="https://ellarubymarketing.com/not-generic" class="cta">Get Instant Access</a>
+      <span class="cta-sub">Free · Watch anytime · Template included</span>
+    </div>
+  </div>
+</section>
+
+<div class="preview-note">Layout preview only. Build the real page in your funnel software using this as your visual blueprint.</div>
+
+</body>
+</html>
